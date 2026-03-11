@@ -1,0 +1,97 @@
+{
+  "categories": {
+    "leadership": [
+      {
+        "id": "L1",
+        "question": "Tell me about a time you had to lead a team through a difficult situation.",
+        "expected_star": {
+          "situation": "Context of the challenge and team dynamics",
+          "task": "Your specific leadership responsibility",
+          "action": "Concrete steps you took to lead",
+          "result": "Measurable outcome and team impact"
+        },
+        "follow_ups": [
+          "What would you do differently?",
+          "How did the team respond to your approach?",
+          "What did you learn from this experience?"
+        ]
+      },
+      {
+        "id": "L2",
+        "question": "Describe a situation where you had to make an unpopular decision.",
+        "expected_star": {
+          "situation": "The context requiring the decision",
+          "task": "Why you were the decision-maker",
+          "action": "How you communicated and implemented it",
+          "result": "The outcome and how people came around"
+        },
+        "follow_ups": [
+          "How did you handle pushback?",
+          "Would you make the same decision again?"
+        ]
+      }
+    ],
+    "conflict": [
+      {
+        "id": "C1",
+        "question": "Tell me about a time you disagreed with a coworker or manager.",
+        "expected_star": {
+          "situation": "The nature of the disagreement",
+          "task": "What needed to be resolved",
+          "action": "Steps you took to find common ground",
+          "result": "Resolution and relationship impact"
+        },
+        "follow_ups": [
+          "What was the root cause of the disagreement?",
+          "How is your relationship with that person now?"
+        ]
+      },
+      {
+        "id": "C2",
+        "question": "Describe a time when you received critical feedback. How did you handle it?",
+        "expected_star": {
+          "situation": "Context of the feedback",
+          "task": "What was being critiqued",
+          "action": "How you processed and acted on it",
+          "result": "Growth or improvement that resulted"
+        },
+        "follow_ups": [
+          "What was the hardest part to accept?",
+          "How has this changed how you give feedback to others?"
+        ]
+      }
+    ],
+    "failure": [
+      {
+        "id": "F1",
+        "question": "Tell me about a time you failed at something. What did you learn?",
+        "expected_star": {
+          "situation": "What you were working on",
+          "task": "Your role and objective",
+          "action": "What went wrong and what you did about it",
+          "result": "Lessons learned and how you applied them"
+        },
+        "follow_ups": [
+          "How did you know you had failed?",
+          "Have you encountered a similar situation since?"
+        ]
+      }
+    ],
+    "teamwork": [
+      {
+        "id": "T1",
+        "question": "Give me an example of a time you worked on a cross-functional team.",
+        "expected_star": {
+          "situation": "The project and team composition",
+          "task": "Your specific role",
+          "action": "How you collaborated across functions",
+          "result": "Project outcome and collaboration quality"
+        },
+        "follow_ups": [
+          "What was the biggest challenge in working cross-functionally?",
+          "How did you align different team priorities?"
+        ]
+      }
+    ]
+  }
+}
